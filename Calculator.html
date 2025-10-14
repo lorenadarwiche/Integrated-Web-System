@@ -1,16 +1,81 @@
 <!DOCTYPE html>
 <html>
 <head>
+    <title>Calculator</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="mystyle.css">
     <script>
         // Auto-redirect to localhost if opened via file:// protocol
         if (window.location.protocol === 'file:') {
             window.location.href = 'http://localhost/IntegratedWebSystem-main/Calculator.html';
         }
     </script>
+    <style>
+        .calculator-container {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            border-radius: 20px;
+            margin: 20px auto;
+            max-width: 500px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .calculator-container h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        form input[type="text"] {
+            width: 100%;
+            max-width: 100%;
+            padding: 15px;
+            font-size: 1.2em;
+            text-align: center;
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .button-grid input[type="button"] {
+            padding: 20px;
+            font-size: 1.5em;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .result-box {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .result-box input[type="text"] {
+            background: transparent;
+            border: none;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #333;
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
     <center>
+        <div class="calculator-container">
+            <h1>🔢 Calculator</h1>
     <script>
         function add(){
             var num1, num2;
@@ -42,25 +107,37 @@
             document.form1.txtResult.value = num1 % num2;
         }
     </script>
-    <form name="form1">
-        Enter the first number:
-        <input type="text" name="txtNum1" size="8"><br><br>
-        Enter the second number:
-        <input type="text" name="txtNum2" size="8"><br><br>
-        <input type="button" value = "+" onclick="add()">
-        <input type="button" value = "/" onclick="divid()">
-        <input type="button" value = "-" onclick="subtract()">
-        <input type="button" value = "*" onclick="multiply()">
-        <input type="button" value = "%" onclick="mod()">
-        <br><br>
-        
-        <input type="text" name="txtResult">
-
-    </form>
-    
-    	<br><br><img src="calculator.png" alt="Calculator" width="300" height="250"><br>
-	<br>
-    <br> <a href="index.html"> Back to Main Page</a>
+            <form name="form1">
+                <label style="color: white; font-size: 1.1em;">Enter the first number:</label>
+                <input type="text" name="txtNum1" size="8">
+                
+                <label style="color: white; font-size: 1.1em;">Enter the second number:</label>
+                <input type="text" name="txtNum2" size="8">
+                
+                <div class="button-grid">
+                    <input type="button" value="+" onclick="add()">
+                    <input type="button" value="-" onclick="subtract()">
+                    <input type="button" value="*" onclick="multiply()">
+                    <input type="button" value="/" onclick="divid()">
+                    <input type="button" value="%" onclick="mod()">
+                </div>
+                
+                <div class="result-box">
+                    <label style="color: #333; font-weight: bold;">Result:</label>
+                    <input type="text" name="txtResult" readonly>
+                </div>
+            </form>
+            
+            <div style="margin-top: 30px;">
+                <img src="calculator.png" alt="Calculator" width="250" height="200" style="border-radius: 15px;">
+            </div>
+            
+            <h3 style="margin-top: 30px;">
+                <a href="index.html" style="padding: 12px 30px; background: rgba(255,255,255,0.2); border-radius: 10px;">
+                    ← Back to Main Page
+                </a>
+            </h3>
+        </div>
     </center>
 </body>
 </html>

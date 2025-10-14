@@ -52,46 +52,77 @@ $conn->close();
     <link rel="stylesheet" href="styling.css">
     <style>
         .loginBox {
-            border: 2px solid #000;
-            padding: 20px;
-            width: 300px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            width: 400px;
             margin: 0 auto;
-            position: relative;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
         }
 
-        .loginBox:before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-color: rgba(0, 0, 0, 0.3);
-            z-index: -1;
+        .loginBox:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        form label {
+            font-size: 1.1em;
+            color: white;
+            text-align: left;
+        }
+
+        form input[type="text"],
+        form input[type="password"] {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        form a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 15px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        form a:hover {
+            background: rgba(255, 255, 255, 0.3);
         }
 
         .error { 
-            color: red; 
+            color: #fff;
             font-weight: bold; 
-            margin: 10px 0; 
-            padding: 10px;
-            border: 2px solid red;
-            background-color: #ffe6e6;
-            max-width: 400px;
-            margin-left: auto;
-            margin-right: auto;
+            margin: 20px auto; 
+            padding: 15px 25px;
+            border: 2px solid #ff4444;
+            background: rgba(255, 68, 68, 0.2);
+            backdrop-filter: blur(10px);
+            max-width: 500px;
+            border-radius: 10px;
+            box-shadow: 0 8px 25px rgba(255, 68, 68, 0.3);
         }
+        
         .success {
-            color: green;
+            color: #fff;
             font-weight: bold;
-            margin: 10px 0;
-            padding: 10px;
-            border: 2px solid green;
-            background-color: #e6ffe6;
-            max-width: 400px;
-            margin-left: auto;
-            margin-right: auto;
+            margin: 20px auto;
+            padding: 15px 25px;
+            border: 2px solid #4CAF50;
+            background: rgba(76, 175, 80, 0.2);
+            backdrop-filter: blur(10px);
+            max-width: 500px;
+            border-radius: 10px;
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.3);
         }
     </style>
 </head>

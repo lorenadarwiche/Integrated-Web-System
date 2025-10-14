@@ -1,32 +1,114 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<TITLE> University </TITLE>
-    <link rel="stylesheet" href="myUniversity.css">
+	<TITLE>My University - Rutgers</TITLE>
+    <link rel="stylesheet" href="mystyle.css">
     <script>
         // Auto-redirect to localhost if opened via file:// protocol
         if (window.location.protocol === 'file:') {
             window.location.href = 'http://localhost/IntegratedWebSystem-main/myUniversity.html';
         }
     </script>
+    <style>
+        .university-container {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            border-radius: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .info-section {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        .info-section h3 {
+            color: #fff;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .info-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border-left: 4px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .info-item strong {
+            color: #fff;
+            font-weight: 600;
+        }
+
+        .logo-container {
+            margin: 30px 0;
+        }
+
+        .logo-container img {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+    </style>
 </head>
 <BODY>
 	<center>
-	<h1> What I Do At Rutgers :) </h1>
-	<br> Email: Ld222@rutgers.edu
-	<br> NetID: Ld222
-	<br> This school has a diversity range of majors and people. 
-	<br> We are located in Newark, NJ. 
+        <div class="university-container">
+            <h1>🎓 What I Do At Rutgers!</h1>
+            
+            <div class="info-section">
+                <h3>Contact Information</h3>
+                <div class="info-item">
+                    <strong>Email:</strong> <span style="color: #fff;">Ld222@rutgers.edu</span>
+                </div>
+                <div class="info-item">
+                    <strong>NetID:</strong> <span style="color: #fff;">Ld222</span>
+                </div>
+            </div>
 
-	<br>
-	Major: Computer Science<br>
-	Current Classes: Software Engineering, Intro to Swift Development, Cognitive Processes, Braven<br>
-	Organization: ColorStack Developers Club<br>
-	<br>
-		<br><br><img src="rutgers.png" alt="rutgers" width="500" height="150"><br>
-	<br>
-	
-	  <br> <a href="index.html"> Back to Main Page</a></center>
+            <div class="info-section">
+                <h3>About Rutgers</h3>
+                <p style="color: #fff; line-height: 1.8;">
+                    This school has a diversity range of majors and people. 
+                    We are located in <strong>Newark, NJ</strong>.
+                </p>
+            </div>
+
+            <div class="info-section">
+                <h3>Academic Information</h3>
+                <div class="info-item">
+                    <strong>Major:</strong> <span style="color: #fff;">Computer Science</span>
+                </div>
+                <div class="info-item">
+                    <strong>Current Classes:</strong> 
+                    <span style="color: #fff;">Software Engineering, Intro to Swift Development, Cognitive Processes, Braven</span>
+                </div>
+                <div class="info-item">
+                    <strong>Organization:</strong> <span style="color: #fff;">ColorStack Developers Club</span>
+                </div>
+            </div>
+
+            <div class="logo-container">
+                <img src="rutgers.png" alt="Rutgers Logo" width="500" height="150">
+            </div>
+            
+            <h3 style="margin-top: 30px;">
+                <a href="index.html" style="padding: 12px 30px; background: rgba(255,255,255,0.2); border-radius: 10px;">
+                    ← Back to Main Page
+                </a>
+            </h3>
+        </div>
+	</center>
 
 </BODY>
 </HTML>

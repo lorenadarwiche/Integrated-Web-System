@@ -1,26 +1,108 @@
 <!DOCTYPE html>
 <html>
 <head>
-	<TITLE> Resume </TITLE>
-	<link rel="stylesheet" href="resume.css">
+	<TITLE>Resume - Lorena</TITLE>
+	<link rel="stylesheet" href="mystyle.css">
     <script>
         // Auto-redirect to localhost if opened via file:// protocol
         if (window.location.protocol === 'file:') {
             window.location.href = 'http://localhost/IntegratedWebSystem-main/resume.html';
         }
     </script>
+    <style>
+        .resume-container {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            border-radius: 20px;
+            margin: 20px auto;
+            max-width: 800px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .pdf-link {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 12px;
+            font-size: 1.2em;
+            font-weight: 600;
+            display: inline-block;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .pdf-link:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .pitch-section {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+
+        .pitch-section p {
+            font-size: 1.15em;
+            line-height: 1.8;
+            margin: 15px 0;
+            color: #fff;
+        }
+
+        .note-box {
+            background: rgba(255, 200, 0, 0.2);
+            border: 2px solid rgba(255, 200, 0, 0.5);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .note-box h3 {
+            color: #fff;
+            font-size: 1.2em;
+            margin: 0;
+        }
+    </style>
 </head>
 <BODY>
+	<center>
+        <div class="resume-container">
+            <h1>📄 Resume</h1>
+            <h2 style="color: #fff; font-size: 1.8em;">Lorena Darwiche</h2>
 
-	<h1><center>Resume</center> </h1>
- 	<h2><center>"Your name"</center></h2>
+            <div style="margin: 30px 0;">
+                <a href="LDResume.pdf" class="pdf-link" target="_blank">
+                    📥 View My Full Resume (PDF)
+                </a>
+            </div>
 
-	<center><br><br>Please click on this <a href="LDResume.pdf">PDF file link</a> to know more a little bit more about me.<br><br>
-		<h2>Note: Click on the back arrow on the top left corner to refer back to this page if you click on any links!</h2>
-		<p class="ex1"> Elevator pitch pt.1</p>
-            <p class="ex1"> Elevator pitch pt.2 </p>
+            <div class="note-box">
+                <h3>💡 Note: The PDF will open in a new tab!</h3>
+            </div>
 
-	
-    <br><a href="index.html"> Back to Main Page</a></center>
+            <div class="pitch-section">
+                <h2 style="color: #fff; margin-bottom: 20px;">About Me</h2>
+                <p>
+                    I am a passionate Computer Science student at Rutgers University with a strong 
+                    interest in web development and software engineering.
+                </p>
+                <p>
+                    I love learning new technologies and building projects that solve real-world 
+                    problems. Currently, I'm focused on full-stack development with PHP, MySQL, 
+                    HTML, CSS, and JavaScript.
+                </p>
+            </div>
+            
+            <h3 style="margin-top: 40px;">
+                <a href="index.html" style="padding: 12px 30px; background: rgba(255,255,255,0.2); border-radius: 10px;">
+                    ← Back to Main Page
+                </a>
+            </h3>
+        </div>
+	</center>
 </BODY>
 </HTML>

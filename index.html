@@ -2,7 +2,7 @@
 
 <html>
 <head>
-	<TITLE> Lorena Facts </TITLE>
+	<TITLE>Lorena's Portfolio</TITLE>
     <link rel="stylesheet" href="mystyle.css">
     <script>
         // Auto-redirect to localhost if opened via file:// protocol
@@ -10,28 +10,120 @@
             window.location.href = 'http://localhost/IntegratedWebSystem-main/index.html';
         }
     </script>
+    <style>
+        .hero-section {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            border-radius: 20px;
+            margin: 20px auto;
+            max-width: 900px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-section h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+        .facts-container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            line-height: 2;
+        }
+
+        .image-container {
+            margin: 30px 0;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .links-section {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        .link-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .link-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .link-card:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .link-card a {
+            display: block;
+            font-size: 1.2em;
+            font-weight: 600;
+        }
+    </style>
 </head>
 <BODY>  
-	<center><h2> <br><br> The wonderful facts about me:</h2>
-        <p>
-        1. My name is "YoUr NaMe PlEaSe"<br>
-        2. FuN FaCt NuM 1<br>
-        3. fUn fAcT nUm 2<br>
-        4. FuN FaCt NuM 3</p>
-	    
-	</center>
-	<br>
-	<center><img src="sunset.jpeg" alt="NYC Sunset" width="750" height="350"><br></center>
+	<center>
+        <div class="hero-section">
+            <h1>👋 Welcome to My Portfolio!</h1>
+            
+            <div class="facts-container">
+                <h2>The Wonderful Facts About Me:</h2>
+                <p>
+                    1. My name is <strong>"Lorena"</strong><br>
+                    2. I'm a Computer Science student at Rutgers University<br>
+                    3. I love building web applications<br>
+                    4. I enjoy learning new technologies!
+                </p>
+            </div>
+            
+            <div class="image-container">
+                <img src="sunset.jpeg" alt="NYC Sunset">
+            </div>
 
-	<center><p>Click on the links below to learn more about me and to see some of the projects I have done for my software engineering course!<br></p>
-	1. <a href='myUniversity.html'>Learn more about what I do at my university!</a>
-	<br>
-	2. <a href='resume.html'>Learn more about me through my resume!</a>
-	<br>
-    3. <a href='Calculator.html'>Go to the Calculator!</a>
-    <br>
-    4. <a href='homepage.html'>Go to the Content Management Systems!</a>
-
+            <div class="links-section">
+                <p style="font-size: 1.2em; margin-bottom: 10px;">Explore my projects and learn more about me!</p>
+                
+                <div class="link-grid">
+                    <div class="link-card">
+                        <a href='myUniversity.html'>🎓 My University</a>
+                        <p style="font-size: 0.9em; margin-top: 10px;">Learn about my university life</p>
+                    </div>
+                    
+                    <div class="link-card">
+                        <a href='resume.html'>📄 Resume</a>
+                        <p style="font-size: 0.9em; margin-top: 10px;">View my professional resume</p>
+                    </div>
+                    
+                    <div class="link-card">
+                        <a href='Calculator.html'>🔢 Calculator</a>
+                        <p style="font-size: 0.9em; margin-top: 10px;">Try my interactive calculator</p>
+                    </div>
+                    
+                    <div class="link-card">
+                        <a href='homepage.html'>🛒 Web System</a>
+                        <p style="font-size: 0.9em; margin-top: 10px;">Content Management & Shopping Cart</p>
+                    </div>
+                </div>
+            </div>
+        </div>
 	</center>
 </BODY>
 </HTML>
