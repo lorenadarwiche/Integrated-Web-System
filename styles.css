@@ -1,13 +1,13 @@
 body {
-  background-color: #8B4513; /* Saddle Brown */
-  color: #F5DEB3; /* Wheat */
+  background: #654321;
+  color: #E4C56C;
 }
 
 h1 {
-  color: #F5DEB3; /* Wheat */
+  color: #E4C56C;
   margin-left: 20px;
 }
 
 a {
-  color: #F5DEB3; /* Wheat */
+  color: #C0A35A;
 }

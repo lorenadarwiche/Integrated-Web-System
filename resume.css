@@ -1,6 +1,6 @@
 body {
-    background-color: #3E2723; /* Very Dark Brown */
-    color: #F5F5F5; /* White Smoke */
+    background: #654321;
+    color: #E4C56C;
     margin-top: 100px;
     margin-bottom: 100px;
     margin-right: 150px;
@@ -8,12 +8,13 @@ body {
 }
 
 h1 {
-    color: #F5F5F5; /* White Smoke */
+    color: #5E3219;
 }
 
 a {
-    color: #F5F5F5; /* White Smoke */
+    color: #A67B5B;
 }
+
 p{
     margin-right: 100px;
     margin-left: 100px;
