@@ -371,7 +371,7 @@ This project was built using knowledge from:
 **Lorena**
 - University: Rutgers University Newark
 - Major: Computer Science
-- Email: Ld222@rutgers.edu
+- Email: darwichelorena2@gmail.com
 
 ---
 
