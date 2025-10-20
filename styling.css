@@ -7,19 +7,19 @@
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   background-image: url('marble.jpeg');
-  background-color: #654321;
+  background-color: #504136;
   background-position: center;
   background-attachment: fixed;
   min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #fefae0;
+  color: #F2D1C9;
   padding: 20px;
 }
 
 h1 {
-  color: white;
+  color: #504136;
   text-align: center;
   font-size: 2.5em;
   margin: 20px 0;
@@ -33,7 +33,7 @@ h1 {
 }
 
 h2 {
-  color: white;
+  color: #504136;
   font-size: 1.3em;
   font-weight: 500;
 }
@@ -55,7 +55,7 @@ h3 a:hover {
 }
 
 a {
-  color: #fefae0;
+  color: #504136;
   text-decoration: none;
   transition: all 0.3s ease;
 }
@@ -87,8 +87,8 @@ input[type="email"]:focus,
 input[type="number"]:focus,
 textarea:focus {
   outline: none;
-  border-color: #667eea;
-  box-shadow: 0 0 15px rgba(102, 126, 234, 0.3);
+  border-color: #9CAF88;
+  box-shadow: 0 0 15px rgba(156, 175, 136, 0.3);
   transform: translateY(-2px);
 }
 
@@ -99,7 +99,7 @@ button {
   margin: 15px 5px;
   border: none;
   border-radius: 8px;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: linear-gradient(135deg, #9CAF88 0%, #b8c9a4 100%);
   color: white;
   font-size: 1.1em;
   font-weight: 600;
@@ -113,7 +113,7 @@ input[type="button"]:hover,
 button:hover {
   transform: translateY(-3px);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
-  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  background: linear-gradient(135deg, #b8c9a4 0%, #9CAF88 100%);
 }
 
 input[type="submit"]:active,
@@ -123,7 +123,7 @@ button:active {
 }
 
 label {
-  color: white;
+  color: #504136;
   font-weight: 500;
   margin-right: 10px;
   display: inline-block;

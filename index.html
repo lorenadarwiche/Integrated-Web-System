@@ -14,9 +14,9 @@
     </script>
     <style>
         .hero-section {
-            background: rgba(50, 45, 43, 0.4);
+            background: rgba(255, 255, 255, 0.6);
             backdrop-filter: blur(20px);
-            border: 2px solid rgba(192, 163, 90, 0.5);
+            border: 2px solid #9CAF88;
             padding: 40px;
             border-radius: 20px;
             margin: 20px auto;
@@ -30,12 +30,13 @@
         }
 
         .facts-container {
-            background: rgba(12, 74, 35, 0.35);
+            background: #9CAF88;
             padding: 25px;
             border-radius: 15px;
             margin: 20px 0;
             line-height: 2;
-            border: 1px solid rgba(192, 163, 90, 0.4);
+            border: 1px solid #504136;
+            color: #504136;
         }
 
         .image-container {
@@ -48,11 +49,11 @@
         }
 
         .links-section {
-            background: rgba(12, 74, 35, 0.35);
+            background: #9CAF88;
             padding: 30px;
             border-radius: 15px;
             margin-top: 30px;
-            border: 1px solid rgba(192, 163, 90, 0.4);
+            border: 1px solid #504136;
         }
 
         .link-grid {
@@ -63,25 +64,34 @@
         }
 
         .link-card {
-            background: rgba(50, 45, 43, 0.45);
+            background: rgba(255, 255, 255, 0.7);
             padding: 20px;
             border-radius: 12px;
             transition: all 0.3s ease;
-            border: 2px solid rgba(192, 163, 90, 0.35);
+            border: 2px solid #504136;
         }
 
         .link-card:hover {
-            background: rgba(28, 99, 49, 0.35);
+            background: #504136;
             transform: translateY(-5px);
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-            border-color: #C0A35A;
+            border-color: #504136;
         }
 
         .link-card a {
             display: block;
             font-size: 1.2em;
             font-weight: 600;
-            color: #E4C56C;
+            color: #504136;
+            transition: color 0.3s ease;
+        }
+
+        .link-card:hover a {
+            color: #F2D1C9;
+        }
+
+        .facts-container h2 {
+            color: #504136;
         }
     </style>
 </head>

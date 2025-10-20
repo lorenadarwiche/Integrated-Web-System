@@ -86,7 +86,7 @@ $conn->close();
 
         form label {
             font-size: 1.1em;
-            color: white;
+            color: #504136;
             text-align: left;
         }
 
@@ -97,7 +97,7 @@ $conn->close();
         }
 
         .error { 
-            color: #fff;
+            color: #504136;
             font-weight: bold; 
             margin: 20px auto; 
             padding: 15px 25px;
@@ -110,16 +110,16 @@ $conn->close();
         }
         
         .success { 
-            color: #fff;
+            color: #504136;
             font-weight: bold;
             margin: 20px auto;
             padding: 15px 25px;
-            border: 2px solid #4CAF50;
-            background: rgba(76, 175, 80, 0.2);
+            border: 2px solid #9CAF88;
+            background: rgba(156, 175, 136, 0.2);
             backdrop-filter: blur(10px);
             max-width: 500px;
             border-radius: 10px;
-            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.3);
+            box-shadow: 0 8px 25px rgba(156, 175, 136, 0.3);
         }
     </style>
 </head>

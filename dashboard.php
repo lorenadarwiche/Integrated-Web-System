@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="mystyle.css">
     <style>
         body {
-            background: #654321;
+            background: #504136;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
@@ -32,7 +32,7 @@
 
         .welcome-banner h1 {
             margin: 0;
-            color: #E4C56C;
+            color: #504136;
             font-size: 2.5em;
         }
 
@@ -47,7 +47,7 @@
         }
 
         .section h2 {
-            color: #E4C56C;
+            color: #504136;
             font-size: 2em;
             margin-bottom: 20px;
             text-align: center;
@@ -62,8 +62,8 @@
         }
 
         table th {
-            background: linear-gradient(135deg, #0C4A23 0%, #1C6331 100%);
-            color: #E4C56C;
+            background: linear-gradient(135deg, #9CAF88 0%, #b8c9a4 100%);
+            color: #504136;
             padding: 15px;
             font-weight: 600;
         }
@@ -78,7 +78,7 @@
         }
 
         table tr:hover {
-            background: rgba(28, 99, 49, 0.15);
+            background: rgba(156, 175, 136, 0.15);
         }
     </style>
 </head>
@@ -87,7 +87,7 @@
 <div class="dashboard-container">
     <div class="welcome-banner">
         <h1>🎯 Dashboard</h1>
-        <p style="color: #E4C56C; font-size: 1.2em; margin: 10px 0;">Welcome! Manage your content and shop below.</p>
+        <p style="color: #504136; font-size: 1.2em; margin: 10px 0; background: transparent;">Welcome! Manage your content and shop below.</p>
     </div>
 
     <div class="section">
